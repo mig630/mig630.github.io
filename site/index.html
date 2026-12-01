@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miguel José Delgado | Desenvolvedor FullStack</title>
+  <meta name="description" content="Portfólio de Miguel José Delgado, Desenvolvedor FullStack em Sorocaba-SP.">
+  <meta name="theme-color" content="#0b1210">
+
+  <meta property="og:title" content="Miguel José Delgado | Desenvolvedor FullStack">
+  <meta property="og:description" content="Gosto de aprender sobre tecnologia!">
+  <meta property="og:image" content="img/perfil.jpg">
+  <link rel="icon" href="img/perfil.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== TOPO ===== -->
+  <header class="barra">
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="marca" href="#inicio">Portfólio</a>
+    <button class="tema-btn" id="temaBtn" aria-label="Alternar tema claro e escuro"><i></i></button>
+
+    <nav class="menu" id="menu">
+      <a href="#sobre">Sobre</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contatos">Contatos</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== APRESENTAÇÃO ===== -->
+    <section class="hero" id="inicio">
+      <div class="hero-texto">
+        <p class="ola">Olá, eu sou o</p>
+        <h1 class="nome">Miguel Delgado</h1>
+        <p class="cargo">Desenvolvedor FullStack</p>
+        <div class="hero-botoes">
+          <a class="botao cheio" href="#contatos">Entrar em contato</a>
+          <a class="botao" href="https://github.com/MiguelJDelgado" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <!-- TROCAR: substituir img/perfil.jpg pela foto dele (quadrada, mesmo nome) -->
+      <img class="hero-foto" src="img/perfil.jpg" alt="Foto de Miguel José Delgado">
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section class="secao" id="sobre">
+      <h2>Sobre mim</h2>
+      <p class="sobre">
+        Sou Desenvolvedor FullStack e gosto de aprender sobre tecnologia! Tenho experiência com diversas
+        tecnologias, como C#, JavaScript, Node.js, React, SQL, NoSQL, xUnit, Selenium, Reqnroll, n8n, entre outras.
+      </p>
+    </section>
+
+    <!-- ===== HABILIDADES ===== -->
+    <section class="secao" id="habilidades">
+      <h2>Habilidades</h2>
+      <ul class="skills">
+        <li>C#</li>
+        <li>JavaScript</li>
+        <li>Node.js</li>
+        <li>React</li>
+        <li>SQL</li>
+        <li>NoSQL</li>
+        <li>xUnit</li>
+        <li>Selenium</li>
+        <li>Reqnroll</li>
+        <li>n8n</li>
+      </ul>
+    </section>
+
+    <!-- ===== PROJETOS ===== -->
+    <section class="secao" id="projetos">
+      <h2>Projetos</h2>
+      <h3 class="subtitulo">Destaques</h3>
+
+      <!-- Para adicionar um projeto, copie este <article> e troque os textos e links:
+      <article class="projeto">
+        <div class="projeto-capa"><img src="img/projeto1.jpg" alt=""><span>Nome do projeto</span></div>
+        <div class="projeto-info">
+          <p>Descrição curta do projeto.</p>
+          <p class="tecs">React · Node.js</p>
+          <div class="projeto-links">
+            <a href="https://..." target="_blank" rel="noopener">Acessar projeto</a>
+            <a href="https://github.com/MiguelJDelgado/..." target="_blank" rel="noopener">Repositório</a>
+          </div>
+        </div>
+      </article>
+      -->
+
+      <div class="projetos">
+        <a class="projeto projeto-github" href="https://github.com/MiguelJDelgado?tab=repositories" target="_blank" rel="noopener">
+          <div class="projeto-capa"><span>Meus repositórios</span></div>
+          <div class="projeto-info">
+            <p>Veja os projetos e códigos que publiquei no GitHub.</p>
+            <p class="projeto-links"><span>Acessar GitHub →</span></p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== CONTATOS ===== -->
+    <section class="secao" id="contatos">
+      <h2>Contatos</h2>
+      <div class="contatos">
+        <a class="contato" href="mailto:migueljd193@gmail.com">
+          <span class="rotulo">E-mail</span><span class="valor">migueljd193@gmail.com</span>
+        </a>
+        <a class="contato" href="https://wa.me/5515988097551?text=Ol%C3%A1%2C%20Miguel!%20Vi%20seu%20portf%C3%B3lio." target="_blank" rel="noopener">
+          <span class="rotulo">WhatsApp</span><span class="valor">(15) 98809-7551</span>
+        </a>
+        <a class="contato" href="https://www.linkedin.com/in/miguel-delgado-544384339/" target="_blank" rel="noopener">
+          <span class="rotulo">LinkedIn</span><span class="valor">miguel-delgado</span>
+        </a>
+        <a class="contato" href="https://github.com/MiguelJDelgado" target="_blank" rel="noopener">
+          <span class="rotulo">GitHub</span><span class="valor">MiguelJDelgado</span>
+        </a>
+        <a class="contato" href="https://instagram.com/mig630" target="_blank" rel="noopener">
+          <span class="rotulo">Instagram</span><span class="valor">@mig630</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">Miguel José Delgado · Sorocaba-SP</footer>
+
+</body>
+</html>
